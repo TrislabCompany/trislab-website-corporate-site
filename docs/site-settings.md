@@ -88,7 +88,7 @@ The JSON-LD is an inline `<script type="application/ld+json">`. Browsers never r
 
 ### Visit counts
 
-`analytics` switches on cookieless visit counts with Plausible, on the production domain only. It also needs an origin in `public/_headers` and a sentence in the privacy policy: [analytics.md](analytics.md).
+`analytics` switches on cookieless visit counts with Plausible or Cloudflare Web Analytics, on the production domain only. It also needs origins in `public/_headers` and a sentence in the privacy policy: [analytics.md](analytics.md).
 
 ## 6. security.txt
 
@@ -125,7 +125,7 @@ Once a year, for the year just ended, for example in January.
 2. Get the visits of the year. A site with analytics takes them from the analytics tool. A site without analytics takes the visits from Cloudflare traffic statistics. Say which one in `--visits-source`.
 3. Run:
 
-   ```
+   ```sh
    pnpm co2 --visits 120000 --visits-source "Cloudflare traffic statistics"
    ```
 
