@@ -125,11 +125,7 @@ Once a year, for the year just ended, for example in January.
 2. Get the visits of the year. A site with analytics takes them from the analytics tool. A site without analytics takes the visits from Cloudflare traffic statistics. Say which one in `--visits-source`.
 3. Run:
 
-<<<<<<< this repository
-   ```sh
-=======
    ```bash
->>>>>>> v0.6.1
    pnpm co2 --visits 120000 --visits-source "Cloudflare traffic statistics"
    ```
 
