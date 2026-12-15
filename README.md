@@ -1,6 +1,6 @@
 # trislab-website-corporate-site
 
-Trislab's corporate site, trislab.com, built from `tl-template-website`. Read this first; the detail is in [`docs/`](docs/).
+Trislab's corporate site, trislab.com, built from `tl-product-website`. Read this first; the detail is in [`docs/`](docs/).
 
 ## What it is
 
@@ -35,7 +35,7 @@ Use it for a site that shows content, such as pages, articles, a company or a do
 
 | Your product… | Choose |
 | --- | --- |
-| Shows content, with no backend of its own | `tl-template-website`, this template |
+| Shows content, with no backend of its own | `tl-product-website`, this template |
 | Lets people work with data, such as forms, lists or a workflow, for one organisation, with its own API and database | `tl-template-webapp` |
 | Serves many customers from one deployment, each a tenant with its own users, plans and data | `tl-template-saas` |
 
